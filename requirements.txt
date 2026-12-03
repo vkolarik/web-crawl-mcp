@@ -1,0 +1,2 @@
+patchright>=1.64
+mcp>=1.2

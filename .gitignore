@@ -1,0 +1,8 @@
+.venv/
+pylibs/
+env.sh
+__pycache__/
+*.pyc
+out/
+.chrome-profile-gt/
+.DS_Store

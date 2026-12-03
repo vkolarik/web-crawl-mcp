@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "web-crawl": {
+      "command": "/ABS/PATH/web-crawl-mcp/.venv/bin/python",
+      "args": ["/ABS/PATH/web-crawl-mcp/mcp_server.py", "--headless"]
+    }
+  }
+}
